@@ -1,0 +1,15 @@
+{
+  "targetLanguage": "en",
+  "input": {
+    "component": "plugins.http_channels:HttpInputChannel",
+    "parameters": {"host": "127.0.0.1", "port": 8103}
+  },
+  "output": {
+    "component": "plugins.file_channels:FileOutputChannel",
+    "parameters": {"directory": "runtime/pipeline/output"}
+  },
+  "llm": {
+    "component": "plugins.ollama_proxy:OllamaProxy",
+    "parameters": {"endpoint": "http://127.0.0.1:11434", "model": "qwen2.5:7b", "options": {"temperature": 0, "seed": 42}}
+  }
+}

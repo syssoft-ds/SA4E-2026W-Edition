@@ -1,0 +1,15 @@
+{
+  "targetLanguage": "ja",
+  "input": {
+    "component": "plugins.file_channels:FileInputChannel",
+    "parameters": {"directory": "runtime/pipeline/input"}
+  },
+  "output": {
+    "component": "plugins.http_channels:HttpOutputChannel",
+    "parameters": {"url": "http://127.0.0.1:8102/messages"}
+  },
+  "llm": {
+    "component": "plugins.ollama_proxy:OllamaProxy",
+    "parameters": {"endpoint": "http://127.0.0.1:11434", "model": "qwen2.5:7b", "options": {"temperature": 0, "seed": 42}}
+  }
+}

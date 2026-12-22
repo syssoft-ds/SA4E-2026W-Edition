@@ -1,0 +1,15 @@
+{
+  "targetLanguage": "de",
+  "input": {
+    "component": "plugins.file_channels:FileInputChannel",
+    "parameters": {"directory": "runtime/single/input"}
+  },
+  "output": {
+    "component": "plugins.file_channels:FileOutputChannel",
+    "parameters": {"directory": "runtime/single/output"}
+  },
+  "llm": {
+    "component": "plugins.mock_proxy:MockLLMProxy",
+    "parameters": {"prefix": "[mock] "}
+  }
+}

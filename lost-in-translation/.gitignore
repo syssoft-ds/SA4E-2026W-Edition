@@ -1,0 +1,4 @@
+# entsteht erst beim Ausführen der Dienste und gehört nicht zur Abgabe
+runtime/
+__pycache__/
+*.pyc
